@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Painel de Natal</title>
+<link rel="stylesheet" href="/admin.css">
+<main>
+<a href="/">Voltar para o cartão</a>
+<h1>🎄 Painel de Natal</h1>
+<p id="status" role="status"></p>
+<form id="login"><label for="pin">Seu PIN</label><input id="pin" type="password" inputmode="numeric" autocomplete="current-password" required minlength="8" maxlength="20" pattern="[0-9]{8,20}"><button>Entrar</button></form>
+<section id="panel" hidden>
+<div class="top"><h2>Presentes</h2><button type="button" id="logout">Sair</button></div>
+<p id="totals"></p>
+<form id="create"><label for="name">Nome no cartão</label><input id="name" maxlength="100" required><label for="value">Valor em reais</label><input id="value" inputmode="decimal" placeholder="45,00" required><button>Criar link individual</button></form>
+<div id="cards"></div>
+<p>Faça cada PIX no seu banco. Depois, marque como pago e mande o comprovante pelo seu WhatsApp particular.</p>
+</section>
+</main><script src="/admin.js"></script></html>
